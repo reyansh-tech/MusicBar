@@ -1,0 +1,12 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary & runtime files
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+.DS_Store

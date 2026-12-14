@@ -1,0 +1,52 @@
+// MusicBar Waybar module definitions
+// Included by ~/.config/waybar/config.jsonc via:
+//   "include": ["~/.config/musicbar/waybar-musicbar.jsonc"]
+{
+    "group/musicbar": {
+        "orientation": "horizontal",
+        "modules": [
+            "image#musicbar-art",
+            "custom/musicbar-info",
+            "custom/musicbar-prev",
+            "custom/musicbar-play",
+            "custom/musicbar-next"
+        ]
+    },
+    "image#musicbar-art": {
+        "exec": "~/.config/musicbar/scripts/musicbar-module.sh art",
+        "size": 18,
+        "signal": 8,
+        "on-click": "~/.config/musicbar/scripts/musicbar-control.sh play-pause"
+    },
+    "custom/musicbar-info": {
+        "exec": "exec ~/.config/musicbar/scripts/musicbar-watch.sh",
+        "return-type": "json",
+        "markup": "pango",
+        "escape": false,
+        "tooltip": true,
+        "on-click": "~/.config/musicbar/scripts/musicbar-click.sh",
+        "on-scroll-up": "~/.config/musicbar/scripts/musicbar-control.sh next",
+        "on-scroll-down": "~/.config/musicbar/scripts/musicbar-control.sh previous"
+    },
+    "custom/musicbar-prev": {
+        "exec": "~/.config/musicbar/scripts/musicbar-module.sh prev",
+        "return-type": "json",
+        "signal": 8,
+        "tooltip": true,
+        "on-click": "~/.config/musicbar/scripts/musicbar-control.sh previous"
+    },
+    "custom/musicbar-play": {
+        "exec": "~/.config/musicbar/scripts/musicbar-module.sh play",
+        "return-type": "json",
+        "signal": 8,
+        "tooltip": true,
+        "on-click": "~/.config/musicbar/scripts/musicbar-control.sh play-pause"
+    },
+    "custom/musicbar-next": {
+        "exec": "~/.config/musicbar/scripts/musicbar-module.sh next",
+        "return-type": "json",
+        "signal": 8,
+        "tooltip": true,
+        "on-click": "~/.config/musicbar/scripts/musicbar-control.sh next"
+    }
+}

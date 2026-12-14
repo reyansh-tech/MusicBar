@@ -1,0 +1,87 @@
+/* MusicBar — Lightweight macOS-inspired music-first styling for Waybar
+ * Palette:
+ *   bg: #19191C | surface: #222126 | hover: #302A2A
+ *   fg: #E8E4E1 | muted: #AAA3A0 | orange: #D9825B | pink: #C98E9C
+ */
+
+#musicbar {
+    padding: 0 2px;
+    margin: 0;
+}
+
+#image.musicbar-art {
+    padding: 0;
+    margin: 4px 6px 4px 4px;
+    border-radius: 3px;
+}
+
+#custom-musicbar-info {
+    padding: 0 6px;
+    margin: 0;
+    color: #E8E4E1;
+    font-weight: 500;
+    background-color: transparent;
+}
+
+#custom-musicbar-info.playing {
+    color: #E8E4E1;
+}
+
+#custom-musicbar-info.paused {
+    color: #AAA3A0;
+}
+
+#custom-musicbar-info.date {
+    padding: 0 10px;
+    color: #E8E4E1;
+    font-weight: 500;
+    border-radius: 4px;
+}
+
+#custom-musicbar-info.date:hover {
+    background-color: #302A2A;
+}
+
+#custom-musicbar-info.hidden {
+    padding: 0;
+    margin: 0;
+}
+
+#custom-musicbar-prev,
+#custom-musicbar-play,
+#custom-musicbar-next {
+    padding: 0 5px;
+    margin: 3px 0;
+    color: #AAA3A0;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: transparent;
+}
+
+#custom-musicbar-play.playing {
+    color: #E8E4E1;
+}
+
+#custom-musicbar-play.paused {
+    color: #D9825B;
+}
+
+#custom-musicbar-prev:hover,
+#custom-musicbar-play:hover,
+#custom-musicbar-next:hover {
+    background-color: #302A2A;
+    color: #E8E4E1;
+}
+
+#custom-musicbar-prev.hidden,
+#custom-musicbar-play.hidden,
+#custom-musicbar-next.hidden {
+    padding: 0;
+    margin: 0;
+}
+
+/* Subtle hover feedback on the right-side clock to indicate calendar click */
+#clock:hover {
+    background-color: #302A2A;
+    border-radius: 4px;
+}
